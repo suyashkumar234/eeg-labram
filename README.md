@@ -14,6 +14,12 @@ This project implements fine-tuning of the **Large Brain Model (LABRAM)** for cr
 
 ---
 
+## Finetuning (specific files) 
+- mmaad_dataset.py
+- modeling_finetune.py
+- modeling_pretrain.py
+- finetune.py
+
 ## Dataset
 
 ### MM-AAD (Multi-Modal Auditory Attention Detection)
